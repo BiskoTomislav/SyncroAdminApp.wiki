@@ -8,7 +8,9 @@ Application helps with managing and tracking company's users, partners and proje
 
 ## Development
 
-Developed with Spring Boot, Thymleaf, Bootstrap, jQuery and MongoDb. Deployed on Ubuntu server and Tomcat application web server.
+Developed with Spring Boot, Thymleaf, Bootstrap, jQuery and MongoDb. 
+
+Deployed on Ubuntu server and Tomcat application web server.
 
 ## Usage
 
