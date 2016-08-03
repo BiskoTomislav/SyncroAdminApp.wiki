@@ -26,11 +26,19 @@ Additionally, admin user can add new application users.
 
 ![login](https://github.com/BiskoTomislav/SyncroAdminApp/blob/master/login.PNG?raw=true)
 
+![bad login](https://github.com/BiskoTomislav/SyncroAdminApp/blob/master/loginbad.PNG?raw=true)
+
 ### Basic table view, with more detailed view after click on row.
 
 ![Table view](https://github.com/BiskoTomislav/SyncroAdminApp/blob/master/usersTable.PNG?raw=true)
 
 ![Details view](https://github.com/BiskoTomislav/SyncroAdminApp/blob/master/details.PNG?raw=true)
+
+### Search
+
+Tabular view has option for a search. Search is done on against all collumns.
+
+![search](https://github.com/BiskoTomislav/SyncroAdminApp/blob/master/search.PNG?raw=true)
 
 ### Add/Edit views as forms with input fields.
 
