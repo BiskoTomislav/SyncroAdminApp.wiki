@@ -20,4 +20,25 @@ Application user can do CRUD operations on all entities (User, Partner, Partners
 
 Additionally, admin user can add new application users.
 
+### Screens
+
+Login was made with Spring security.
+
+![login](https://github.com/BiskoTomislav/SyncroAdminApp/blob/master/login.PNG?raw=true)
+
+Basic table view, with more detailed view after click on row.
+
+![Table view](https://github.com/BiskoTomislav/SyncroAdminApp/blob/master/usersTable.PNG?raw=true)
+
+![Details view](https://github.com/BiskoTomislav/SyncroAdminApp/blob/master/details.PNG?raw=true)
+
+Add/Edit views as forms with input fields.
+
+![Edit](https://github.com/BiskoTomislav/SyncroAdminApp/blob/master/userEdit.PNG?raw=true)
+
+![Add project to an user](https://github.com/BiskoTomislav/SyncroAdminApp/blob/master/addProject.PNG)
+
+Admin users can add new application users
+
+![Administration](https://github.com/BiskoTomislav/SyncroAdminApp/blob/master/administration.PNG)
  
