@@ -26,9 +26,11 @@ Additionally, admin user can add new application users.
 
 ![login](https://github.com/BiskoTomislav/SyncroAdminApp/blob/master/login.PNG?raw=true)
 
-### Basic table view, with more detailed view after click on row.
+### Basic table view
 
 ![Table view](https://github.com/BiskoTomislav/SyncroAdminApp/blob/master/usersTable.PNG?raw=true)
+
+### More detailed view after click on row
 
 ![Details view](https://github.com/BiskoTomislav/SyncroAdminApp/blob/master/details.PNG?raw=true)
 
