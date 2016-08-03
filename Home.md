@@ -15,7 +15,7 @@ Developed with:
 * jQuery
 * MongoDb 
 
-Deployed on _Ubuntu Server_ and _Tomcat _ application web server.
+Deployed on _Ubuntu Server_ and _Tomcat_ application web server.
 
 ## Usage
 
